@@ -1,0 +1,11 @@
+name = "ziwei-gemini"
+compatibility_date = "2024-09-23"
+compatibility_flags = ["nodejs_compat"]
+pages_build_output_dir = ".vercel/output/static"
+
+# Bind your own Cloudflare KV namespace in the Pages Dashboard:
+# Settings -> Functions -> KV namespace bindings -> ARCHIVE_KV
+# Or uncomment and fill your own KV Namespace ID for local wrangler dev:
+# [[kv_namespaces]]
+# binding = "ARCHIVE_KV"
+# id = "YOUR_KV_NAMESPACE_ID"
